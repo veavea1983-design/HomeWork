@@ -1,0 +1,12 @@
+*> Настройки сети
+set gateway = 1
+
+@{
+    network = @{
+        gateway = $gateway$;
+        ports = @{
+            http = 80;
+            https = 443;
+        };
+    };
+}
