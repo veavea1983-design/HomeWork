@@ -1,0 +1,11 @@
+*> Настройки сервера
+set port = 8080
+set workers = 4
+
+@{
+    server = @{
+        port = $port$;
+        workers = $workers$;
+    };
+    timeout = 30;
+}
