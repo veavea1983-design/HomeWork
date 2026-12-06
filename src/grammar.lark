@@ -1,0 +1,19 @@
+start: declaration* value
+
+declaration: "set" NAME "=" value
+
+?value: NUMBER -> number
+      | REFERENCE -> reference
+      | dictionary
+
+dictionary: "@{" pair* "}"
+pair: NAME "=" value ";"
+
+NAME: /[a-z]+/
+NUMBER: /[0-9]+/
+REFERENCE: /\$[a-z]+\$/
+COMMENT: /\*>[^\n]*/
+
+%import common.WS
+%ignore WS
+%ignore COMMENT
