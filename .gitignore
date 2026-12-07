@@ -1,8 +1,10 @@
 __pycache__/
 *.pyc
+*.pyo
 .venv/
 .pytest_cache/
 .idea/
 .vscode/
-result.yaml
+*.yaml
+*.yml
 output/
