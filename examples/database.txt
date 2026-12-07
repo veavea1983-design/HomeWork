@@ -1,0 +1,17 @@
+*> Настройки базы данных
+set port = 5432
+set connections = 100
+
+@{
+    database = @{
+        port = $port$;
+        pool = @{
+            maximum = $connections$;
+            minimum = 5;
+        };
+    };
+    backup = @{
+        interval = 24;
+        copies = 7;
+    };
+}
